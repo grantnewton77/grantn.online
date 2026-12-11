@@ -2,95 +2,128 @@
 <html lang="id" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>KIM - PT Karya Inovasi Mutu</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karya Inovasi Mutu: Home - PT Karya Inovasi Mutu</title>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
 
 <body class="bg-white text-gray-700 antialiased">
 
-    <!-- ================= HEADER ================= -->
+    <!-- ================= TOP BAR (IDENTIK CORPORATE KIM + LINK KAMPUS) ================= -->
+    <div class="bg-blue-950 text-blue-100 text-xs py-2 border-b border-blue-900">
+        <div class="max-w-7xl mx-auto px-5 flex flex-wrap justify-between items-center gap-2">
+            <div class="flex flex-wrap items-center gap-4">
+                <span>✉ info@kimmanajemen.co.id</span>
+                <span class="hidden sm:inline">☎ +62 21 3970 1924</span>
+            </div>
+            <div class="flex items-center gap-4 font-semibold">
+                <a href="https://fti.unai.edu/" target="_blank" rel="noopener noreferrer" class="text-cyan-300 hover:text-yellow-300 transition">
+                    FTI UNAI ↗
+                </a>
+                <span class="text-blue-700">|</span>
+                <a href="https://unai.edu/" target="_blank" rel="noopener noreferrer" class="text-cyan-300 hover:text-yellow-300 transition">
+                    UNAI Website ↗
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= HEADER & NAVIGASI 5 HALAMAN ================= -->
     <header class="bg-white sticky top-0 z-50 shadow-sm border-b border-gray-100">
-        <nav aria-label="Navigasi Utama" class="max-w-7xl mx-auto px-5 py-4 flex flex-wrap justify-between items-center gap-4">
+        <nav aria-label="Navigasi Utama" class="max-w-7xl mx-auto px-5 py-4 flex justify-between items-center">
 
             <!-- LOGO -->
-            <a href="#home" class="focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-700 rounded">
+            <a href="index.html" class="focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-700 rounded">
                 <img
                     src="images/Logo-PT-Karya-Inovasi-Mutu.png"
                     alt="Logo PT Karya Inovasi Mutu - KIM Consulting and Training"
-                    class="w-40 md:w-48 h-auto object-contain"
+                    class="w-36 sm:w-44 md:w-48 h-auto object-contain"
                 >
             </a>
 
-            <!-- MENU -->
-            <div class="flex flex-wrap items-center gap-x-5 gap-y-3 text-sm font-semibold">
-                <a href="#home" class="text-blue-700 hover:text-cyan-500 px-1 py-1 rounded focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-700 transition">
+            <!-- HAMBURGER BUTTON (MOBILE) -->
+            <button id="menu-btn" type="button" aria-label="Buka Menu" aria-expanded="false"
+                    class="lg:hidden p-2 rounded-md text-blue-900 hover:bg-blue-50 focus:outline-none focus:ring-2 focus:ring-blue-700 transition">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path id="menu-icon" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </button>
+
+            <!-- DESKTOP MENU (5 HALAMAN PROYEK + CTA ASLI KIM) -->
+            <div class="hidden lg:flex items-center gap-x-6 text-sm font-semibold">
+                <a href="index.html" class="text-blue-700 border-b-2 border-blue-700 pb-1 transition">
                     Home
                 </a>
-                <a href="#about" class="hover:text-blue-700 px-1 py-1 rounded focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-700 transition">
-                    About
+                <a href="biodata.html" class="hover:text-blue-700 pb-1 transition">
+                    Biodata
                 </a>
-                <a href="#services" class="hover:text-blue-700 px-1 py-1 rounded focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-700 transition">
-                    Services
+                <a href="contact_us.html" class="hover:text-blue-700 pb-1 transition">
+                    Contact Us
                 </a>
-                <a href="#team" class="hover:text-blue-700 px-1 py-1 rounded focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-700 transition">
-                    Team
+                <a href="posts.html" class="hover:text-blue-700 pb-1 transition">
+                    Posts
                 </a>
-                <a href="#blog" class="hover:text-blue-700 px-1 py-1 rounded focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-700 transition">
-                    Blog
+                <a href="freepage.html" class="hover:text-blue-700 pb-1 transition">
+                    Free Page
                 </a>
-                <a href="#contact" class="hover:text-blue-700 px-1 py-1 rounded focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-700 transition">
-                    Contact
-                </a>
-                <a href="#contact"
+                <a href="https://kimmanajemen.co.id/wp-content/uploads/2022/11/Company-Profile-PT-Karya-Inovasi-Mutu.pdf"
+                   target="_blank" rel="noopener noreferrer"
                    class="bg-blue-700 text-white px-5 py-3 hover:bg-cyan-600 focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-blue-700 transition">
                     Get a profile
                 </a>
             </div>
-
         </nav>
+
+        <!-- MOBILE DROPDOWN MENU -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-gray-100 px-5 py-4 space-y-3 text-sm font-semibold shadow-md">
+            <a href="index.html" class="block text-blue-700 py-2 border-b border-gray-50">Home</a>
+            <a href="biodata.html" class="block hover:text-blue-700 py-2 border-b border-gray-50">Biodata</a>
+            <a href="contact_us.html" class="block hover:text-blue-700 py-2 border-b border-gray-50">Contact Us</a>
+            <a href="posts.html" class="block hover:text-blue-700 py-2 border-b border-gray-50">Posts</a>
+            <a href="freepage.html" class="block hover:text-blue-700 py-2 border-b border-gray-50">Free Page</a>
+            <a href="https://kimmanajemen.co.id/wp-content/uploads/2022/11/Company-Profile-PT-Karya-Inovasi-Mutu.pdf"
+               target="_blank" rel="noopener noreferrer"
+               class="block text-center bg-blue-700 text-white px-5 py-3 hover:bg-cyan-600 transition">
+                Get a profile
+            </a>
+        </div>
     </header>
 
     <main>
 
         <!-- ================= HERO ================= -->
         <section id="home" class="relative min-h-[490px] md:min-h-[570px] flex items-center overflow-hidden">
-
-            <!-- BACKGROUND IMAGE -->
             <img
                 src="images/hero.jpg"
                 alt="Pertemuan tim profesional PT Karya Inovasi Mutu"
                 class="absolute inset-0 w-full h-full object-cover"
             >
-
-            <!-- OVERLAY -->
             <div class="absolute inset-0 bg-blue-950/75"></div>
 
-            <!-- HERO CONTENT -->
-            <div class="relative max-w-7xl mx-auto px-6 py-24 w-full">
+            <div class="relative max-w-7xl mx-auto px-6 py-20 md:py-24 w-full">
                 <div class="max-w-2xl text-white">
-
-                    <p class="text-cyan-300 text-sm font-bold tracking-widest mb-5">
+                    <p class="text-cyan-300 text-xs sm:text-sm font-bold tracking-widest mb-4 uppercase">
                         KIM CONSULTING & TRAINING
                     </p>
-
-                    <h1 class="text-4xl md:text-6xl font-bold leading-tight mb-6">
+                    <h1 class="text-3xl sm:text-4xl md:text-6xl font-bold leading-tight mb-6">
                         An Effective Management System
                     </h1>
-
-                    <p class="text-lg md:text-xl text-gray-100 leading-relaxed mb-9">
+                    <p class="text-base sm:text-lg md:text-xl text-gray-100 leading-relaxed mb-9">
                         PT. Karya Inovasi Mutu bergerak di bidang
                         Jasa Konsultan dan Pelatihan Manajemen.
                     </p>
-
-                    <a href="#about"
-                       class="inline-block bg-yellow-400 text-blue-950 px-8 py-3 font-bold hover:bg-yellow-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-offset-blue-950 focus-visible:ring-yellow-400 transition">
-                        Pelajari Kami
-                    </a>
-
+                    <div class="flex flex-wrap gap-4">
+                        <a href="#about"
+                           class="inline-block bg-yellow-400 text-blue-950 px-7 py-3 font-bold hover:bg-yellow-300 transition">
+                            Pelajari Kami
+                        </a>
+                        <a href="#services"
+                           class="inline-block border border-white text-white px-7 py-3 font-semibold hover:bg-white hover:text-blue-950 transition">
+                            Layanan ISO
+                        </a>
+                    </div>
                 </div>
             </div>
-
         </section>
 
         <!-- ================= VISION & MISSION ================= -->
@@ -141,7 +174,6 @@
         <section id="about" class="py-20 bg-gray-50">
             <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
 
-                <!-- IMAGE -->
                 <div>
                     <img
                         src="images/about.jpg"
@@ -150,7 +182,6 @@
                     >
                 </div>
 
-                <!-- TEXT -->
                 <div>
                     <p class="text-cyan-600 text-sm font-bold tracking-widest mb-3">
                         ABOUT KIM CONSULTING & TRAINING
@@ -173,7 +204,6 @@
                         kualitas standar internasional perusahaan.
                     </p>
 
-                    <!-- SERVICES LIST -->
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
                         <p class="text-blue-800 font-semibold">
                             <span class="text-cyan-500 mr-1">✓</span>
@@ -194,7 +224,7 @@
                     </div>
 
                     <a href="#services"
-                       class="inline-block bg-blue-700 text-white px-7 py-3 font-semibold hover:bg-cyan-600 focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-blue-700 transition">
+                       class="inline-block bg-blue-700 text-white px-7 py-3 font-semibold hover:bg-cyan-600 transition">
                         Selengkapnya
                     </a>
                 </div>
@@ -202,11 +232,10 @@
             </div>
         </section>
 
-        <!-- ================= SERVICES ================= -->
+        <!-- ================= SERVICES & ISO PRODUCTS ================= -->
         <section id="services" class="py-20 bg-white">
             <div class="max-w-7xl mx-auto px-6">
 
-                <!-- SECTION TITLE -->
                 <div class="text-center max-w-2xl mx-auto mb-14">
                     <p class="text-cyan-600 font-bold tracking-widest mb-3">
                         WHAT WE DO
@@ -221,73 +250,46 @@
                     </p>
                 </div>
 
-                <!-- SERVICE CARDS -->
+                <!-- 4 SERVICE CARDS -->
                 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-7">
-
-                    <!-- CARD 1 -->
                     <article class="group bg-white border border-gray-100 shadow-sm p-8 hover:shadow-xl transition">
-                        <div class="w-14 h-14 flex items-center justify-center bg-blue-50 text-blue-700 text-3xl mb-6" aria-hidden="true">
-                            ▤
-                        </div>
-                        <h3 class="text-lg font-bold text-blue-900 mb-4">
-                            Management System Training
-                        </h3>
+                        <div class="w-14 h-14 flex items-center justify-center bg-blue-50 text-blue-700 text-3xl mb-6" aria-hidden="true">▤</div>
+                        <h3 class="text-lg font-bold text-blue-900 mb-4">Management System Training</h3>
                         <p class="text-gray-500 text-sm leading-7">
-                            Pelatihan sistem manajemen untuk membantu
-                            meningkatkan pemahaman dan kompetensi
-                            dalam penerapan standar manajemen.
+                            Pelatihan sistem manajemen untuk membantu meningkatkan pemahaman dan kompetensi dalam penerapan standar manajemen.
                         </p>
-                        <div class="w-10 h-1 bg-cyan-500 mt-7 group-hover:w-full transition-all"></div>
+                        <div class="w-10 h-1 bg-cyan-500 mt-7 group-hover:w-full transition-all duration-300"></div>
                     </article>
 
-                    <!-- CARD 2 -->
                     <article class="group bg-white border border-gray-100 shadow-sm p-8 hover:shadow-xl transition">
-                        <div class="w-14 h-14 flex items-center justify-center bg-blue-50 text-blue-700 text-3xl mb-6" aria-hidden="true">
-                            ◈
-                        </div>
-                        <h3 class="text-lg font-bold text-blue-900 mb-4">
-                            Management System Consulting
-                        </h3>
+                        <div class="w-14 h-14 flex items-center justify-center bg-blue-50 text-blue-700 text-3xl mb-6" aria-hidden="true">◈</div>
+                        <h3 class="text-lg font-bold text-blue-900 mb-4">Management System Consulting</h3>
                         <p class="text-gray-500 text-sm leading-7">
-                            Memberikan konsultasi dan pendampingan
-                            penerapan sistem manajemen perusahaan.
+                            Memberikan konsultasi dan pendampingan penerapan sistem manajemen perusahaan.
                         </p>
-                        <div class="w-10 h-1 bg-cyan-500 mt-7 group-hover:w-full transition-all"></div>
+                        <div class="w-10 h-1 bg-cyan-500 mt-7 group-hover:w-full transition-all duration-300"></div>
                     </article>
 
-                    <!-- CARD 3 -->
                     <article class="group bg-white border border-gray-100 shadow-sm p-8 hover:shadow-xl transition">
-                        <div class="w-14 h-14 flex items-center justify-center bg-blue-50 text-blue-700 text-3xl mb-6" aria-hidden="true">
-                            ▣
-                        </div>
-                        <h3 class="text-lg font-bold text-blue-900 mb-4">
-                            Product Standardization
-                        </h3>
+                        <div class="w-14 h-14 flex items-center justify-center bg-blue-50 text-blue-700 text-3xl mb-6" aria-hidden="true">▣</div>
+                        <h3 class="text-lg font-bold text-blue-900 mb-4">Product Standardization</h3>
                         <p class="text-gray-500 text-sm leading-7">
-                            Membantu perusahaan memenuhi standar
-                            dan persyaratan kualitas produk.
+                            Membantu perusahaan memenuhi standar dan persyaratan kualitas produk.
                         </p>
-                        <div class="w-10 h-1 bg-cyan-500 mt-7 group-hover:w-full transition-all"></div>
+                        <div class="w-10 h-1 bg-cyan-500 mt-7 group-hover:w-full transition-all duration-300"></div>
                     </article>
 
-                    <!-- CARD 4 -->
                     <article class="group bg-white border border-gray-100 shadow-sm p-8 hover:shadow-xl transition">
-                        <div class="w-14 h-14 flex items-center justify-center bg-blue-50 text-blue-700 text-3xl mb-6" aria-hidden="true">
-                            ◎
-                        </div>
-                        <h3 class="text-lg font-bold text-blue-900 mb-4">
-                            Inspection
-                        </h3>
+                        <div class="w-14 h-14 flex items-center justify-center bg-blue-50 text-blue-700 text-3xl mb-6" aria-hidden="true">◎</div>
+                        <h3 class="text-lg font-bold text-blue-900 mb-4">Inspection</h3>
                         <p class="text-gray-500 text-sm leading-7">
-                            Layanan pemeriksaan untuk mendukung
-                            kualitas dan kesesuaian standar.
+                            Layanan pemeriksaan untuk mendukung kualitas dan kesesuaian standar.
                         </p>
-                        <div class="w-10 h-1 bg-cyan-500 mt-7 group-hover:w-full transition-all"></div>
+                        <div class="w-10 h-1 bg-cyan-500 mt-7 group-hover:w-full transition-all duration-300"></div>
                     </article>
-
                 </div>
 
-                <!-- ISO PRODUCT -->
+                <!-- 9 ISO STANDARDS -->
                 <div class="mt-24">
                     <div class="text-center mb-12">
                         <p class="text-cyan-600 font-bold tracking-widest mb-3">
@@ -302,39 +304,39 @@
                     </div>
 
                     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-                        <div class="border border-gray-100 p-7 shadow-sm hover:shadow-lg transition">
+                        <div class="border border-gray-100 p-7 shadow-sm hover:shadow-lg hover:-translate-y-1 transition duration-300">
                             <h3 class="text-2xl font-bold text-blue-700 mb-3">ISO 50001:2011</h3>
                             <p class="text-gray-500 text-sm">Energy Management System Certification</p>
                         </div>
-                        <div class="border border-gray-100 p-7 shadow-sm hover:shadow-lg transition">
+                        <div class="border border-gray-100 p-7 shadow-sm hover:shadow-lg hover:-translate-y-1 transition duration-300">
                             <h3 class="text-2xl font-bold text-blue-700 mb-3">ISO 13485:2016</h3>
                             <p class="text-gray-500 text-sm">Medical Devices, Quality Management System</p>
                         </div>
-                        <div class="border border-gray-100 p-7 shadow-sm hover:shadow-lg transition">
+                        <div class="border border-gray-100 p-7 shadow-sm hover:shadow-lg hover:-translate-y-1 transition duration-300">
                             <h3 class="text-2xl font-bold text-blue-700 mb-3">ISO 45001:2018</h3>
                             <p class="text-gray-500 text-sm">Occupational Health & Safety Management System</p>
                         </div>
-                        <div class="border border-gray-100 p-7 shadow-sm hover:shadow-lg transition">
+                        <div class="border border-gray-100 p-7 shadow-sm hover:shadow-lg hover:-translate-y-1 transition duration-300">
                             <h3 class="text-2xl font-bold text-blue-700 mb-3">ISO 27001:2013</h3>
                             <p class="text-gray-500 text-sm">Information Security Management System</p>
                         </div>
-                        <div class="border border-gray-100 p-7 shadow-sm hover:shadow-lg transition">
+                        <div class="border border-gray-100 p-7 shadow-sm hover:shadow-lg hover:-translate-y-1 transition duration-300">
                             <h3 class="text-2xl font-bold text-blue-700 mb-3">ISO 22000:2018</h3>
                             <p class="text-gray-500 text-sm">Food Safety Management System</p>
                         </div>
-                        <div class="border border-gray-100 p-7 shadow-sm hover:shadow-lg transition">
+                        <div class="border border-gray-100 p-7 shadow-sm hover:shadow-lg hover:-translate-y-1 transition duration-300">
                             <h3 class="text-2xl font-bold text-blue-700 mb-3">HACCP</h3>
                             <p class="text-gray-500 text-sm">Hazard Analysis & Critical Control Points</p>
                         </div>
-                        <div class="border border-gray-100 p-7 shadow-sm hover:shadow-lg transition">
+                        <div class="border border-gray-100 p-7 shadow-sm hover:shadow-lg hover:-translate-y-1 transition duration-300">
                             <h3 class="text-2xl font-bold text-blue-700 mb-3">ISO 37001:2016</h3>
                             <p class="text-gray-500 text-sm">Anti Bribery Management Systems</p>
                         </div>
-                        <div class="border border-gray-100 p-7 shadow-sm hover:shadow-lg transition">
+                        <div class="border border-gray-100 p-7 shadow-sm hover:shadow-lg hover:-translate-y-1 transition duration-300">
                             <h3 class="text-2xl font-bold text-blue-700 mb-3">ISO 14001:2015</h3>
                             <p class="text-gray-500 text-sm">Environmental Management System</p>
                         </div>
-                        <div class="border border-gray-100 p-7 shadow-sm hover:shadow-lg transition">
+                        <div class="border border-gray-100 p-7 shadow-sm hover:shadow-lg hover:-translate-y-1 transition duration-300">
                             <h3 class="text-2xl font-bold text-blue-700 mb-3">ISO 9001:2015</h3>
                             <p class="text-gray-500 text-sm">Quality Management System</p>
                         </div>
@@ -349,30 +351,18 @@
             <div class="max-w-7xl mx-auto px-6">
 
                 <div class="text-center max-w-2xl mx-auto mb-14">
-                    <p class="text-cyan-600 font-bold tracking-widest mb-3">
-                        OUR PEOPLE
-                    </p>
-                    <h2 class="text-3xl md:text-4xl font-bold text-blue-900 mb-5">
-                        Our Team
-                    </h2>
+                    <p class="text-cyan-600 font-bold tracking-widest mb-3">OUR PEOPLE</p>
+                    <h2 class="text-3xl md:text-4xl font-bold text-blue-900 mb-5">Our Team</h2>
                     <p class="text-gray-600 leading-8">
-                        Kami mempunyai tim dengan anggota-anggota
-                        yang berkompeten di bidangnya. Percayakan
-                        konsultasi dan training manajemen bersama
-                        Karya Inovasi Mutu.
+                        Kami mempunyai tim dengan anggota-anggota yang berkompeten di bidangnya.
+                        Percayakan konsultasi dan training manajemen bersama Karya Inovasi Mutu.
                     </p>
                 </div>
 
                 <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-7">
-
-                    <!-- MEMBER 1 -->
                     <div class="bg-white text-center shadow-sm hover:shadow-lg transition">
                         <div class="overflow-hidden">
-                            <img
-                                src="images/team-1.jpg"
-                                alt="Foto profil Fakhriyanto - Consultant and Trainer"
-                                class="w-full aspect-square object-cover hover:scale-105 transition duration-300"
-                            >
+                            <img src="images/team-1.jpg" alt="Foto profil Fakhriyanto - Consultant and Trainer" class="w-full aspect-square object-cover hover:scale-105 transition duration-300">
                         </div>
                         <div class="p-5">
                             <h3 class="font-bold text-blue-900 text-lg">Fakhriyanto</h3>
@@ -380,14 +370,9 @@
                         </div>
                     </div>
 
-                    <!-- MEMBER 2 -->
                     <div class="bg-white text-center shadow-sm hover:shadow-lg transition">
                         <div class="overflow-hidden">
-                            <img
-                                src="images/team-2.jpg"
-                                alt="Foto profil Dwi S.P. Lembasi - Head Office"
-                                class="w-full aspect-square object-cover hover:scale-105 transition duration-300"
-                            >
+                            <img src="images/team-2.jpg" alt="Foto profil Dwi S.P. Lembasi - Head Office" class="w-full aspect-square object-cover hover:scale-105 transition duration-300">
                         </div>
                         <div class="p-5">
                             <h3 class="font-bold text-blue-900 text-lg">Dwi S.P. Lembasi</h3>
@@ -395,14 +380,9 @@
                         </div>
                     </div>
 
-                    <!-- MEMBER 3 -->
                     <div class="bg-white text-center shadow-sm hover:shadow-lg transition">
                         <div class="overflow-hidden">
-                            <img
-                                src="images/team-3.jpg"
-                                alt="Foto profil Ayu Pratiwi - Business Development"
-                                class="w-full aspect-square object-cover hover:scale-105 transition duration-300"
-                            >
+                            <img src="images/team-3.jpg" alt="Foto profil Ayu Pratiwi - Business Development" class="w-full aspect-square object-cover hover:scale-105 transition duration-300">
                         </div>
                         <div class="p-5">
                             <h3 class="font-bold text-blue-900 text-lg">Ayu Pratiwi</h3>
@@ -410,116 +390,97 @@
                         </div>
                     </div>
 
-                    <!-- MEMBER 4 -->
                     <div class="bg-white text-center shadow-sm hover:shadow-lg transition">
                         <div class="overflow-hidden">
-                            <img
-                                src="images/team-4.jpg"
-                                alt="Foto profil Raihan - Admin Support"
-                                class="w-full aspect-square object-cover hover:scale-105 transition duration-300"
-                            >
+                            <img src="images/team-4.jpg" alt="Foto profil Raihan - Admin Support" class="w-full aspect-square object-cover hover:scale-105 transition duration-300">
                         </div>
                         <div class="p-5">
                             <h3 class="font-bold text-blue-900 text-lg">Raihan</h3>
                             <p class="text-cyan-600 text-sm mt-2">Admin Support</p>
                         </div>
                     </div>
-
                 </div>
             </div>
         </section>
 
-        <!-- ================= BLOG ================= -->
+        <!-- ================= BLOG (DENGAN CUPLIKAN & TANGGAL ASLI KIM) ================= -->
         <section id="blog" class="py-20 bg-white">
             <div class="max-w-7xl mx-auto px-6">
 
                 <div class="text-center mb-14">
-                    <p class="text-cyan-600 font-bold tracking-widest mb-3">
-                        LATEST INFORMATION
-                    </p>
-                    <h2 class="text-3xl md:text-4xl font-bold text-blue-900">
-                        Blog
-                    </h2>
+                    <p class="text-cyan-600 font-bold tracking-widest mb-3">LATEST INFORMATION</p>
+                    <h2 class="text-3xl md:text-4xl font-bold text-blue-900">Blog</h2>
                     <p class="text-gray-500 mt-4">
-                        Artikel dan Berita terkait dunia konsultasi
-                        & training manajemen serta produk ISO.
+                        Artikel dan Berita terkait dunia konsultasi & training manajemen serta produk ISO.
                     </p>
                 </div>
 
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-
                     <!-- BLOG 1 -->
-                    <article class="border border-gray-100 shadow-sm hover:shadow-lg transition">
-                        <img
-                            src="images/blog-1.jpg"
-                            alt="Ilustrasi 9 Jenis ISO yang dilayani PT Karya Inovasi Mutu"
-                            class="w-full h-48 object-cover"
-                        >
-                        <div class="p-6">
-                            <p class="text-cyan-600 text-sm font-semibold mb-3">Tentang ISO</p>
-                            <h3 class="text-lg font-bold text-blue-900 mb-4">
-                                9 Jenis ISO Yang Dilayani Oleh PT. Karya Inovasi Mutu
-                            </h3>
-                            <p class="text-gray-500 text-sm leading-7 mb-5">
-                                Ada berbagai jenis ISO yang akan PT Karya
-                                Inovasi Mutu layani untuk membantu mendapatkan
-                                sertifikasi ISO.
-                            </p>
-                            <a href="#services"
-                               class="text-blue-700 font-semibold hover:text-cyan-500 focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-700 rounded">
-                                Read More »
-                            </a>
+                    <article class="border border-gray-100 shadow-sm hover:shadow-lg transition flex flex-col justify-between">
+                        <div>
+                            <img src="images/blog-1.jpg" alt="Ilustrasi 9 Jenis ISO yang dilayani PT Karya Inovasi Mutu" class="w-full h-48 object-cover">
+                            <div class="p-6">
+                                <p class="text-cyan-600 text-xs font-bold uppercase tracking-wider mb-2">Tentang ISO</p>
+                                <h3 class="text-lg font-bold text-blue-900 mb-3">
+                                    9 Jenis ISO Yang Dilayani Oleh PT. Karya Inovasi Mutu
+                                </h3>
+                                <p class="text-gray-500 text-sm leading-7 mb-5">
+                                    Kimmanajemen.co.id – Ada berbagai jenis ISO yang akan PT Karya Inovasi Mutu (KIM) layani, sehingga dapat memudahkan Anda dalam mendapatkan sertifikasi dari ISO.
+                                </p>
+                                <a href="#services" class="text-blue-700 text-sm font-semibold hover:text-cyan-500 transition">
+                                    Read More »
+                                </a>
+                            </div>
+                        </div>
+                        <div class="px-6 py-3 border-t border-gray-100 text-xs text-gray-400">
+                            kim • 16/01/2023 • No Comments
                         </div>
                     </article>
 
                     <!-- BLOG 2 -->
-                    <article class="border border-gray-100 shadow-sm hover:shadow-lg transition">
-                        <img
-                            src="images/blog-2.jpg"
-                            alt="Ilustrasi kegiatan pelatihan sistem manajemen ISO"
-                            class="w-full h-48 object-cover"
-                        >
-                        <div class="p-6">
-                            <p class="text-cyan-600 text-sm font-semibold mb-3">Pelatihan</p>
-                            <h3 class="text-lg font-bold text-blue-900 mb-4">
-                                Informasi Lengkap Mengenai Pelatihan ISO
-                            </h3>
-                            <p class="text-gray-500 text-sm leading-7 mb-5">
-                                Pelatihan ISO dapat membantu perusahaan
-                                maupun para karyawan memahami lebih jauh
-                                mengenai International Organization for Standardization.
-                            </p>
-                            <a href="#services"
-                               class="text-blue-700 font-semibold hover:text-cyan-500 focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-700 rounded">
-                                Read More »
-                            </a>
+                    <article class="border border-gray-100 shadow-sm hover:shadow-lg transition flex flex-col justify-between">
+                        <div>
+                            <img src="images/blog-2.jpg" alt="Ilustrasi kegiatan pelatihan sistem manajemen ISO" class="w-full h-48 object-cover">
+                            <div class="p-6">
+                                <p class="text-cyan-600 text-xs font-bold uppercase tracking-wider mb-2">Pelatihan</p>
+                                <h3 class="text-lg font-bold text-blue-900 mb-3">
+                                    Informasi Lengkap Mengenai Pelatihan ISO
+                                </h3>
+                                <p class="text-gray-500 text-sm leading-7 mb-5">
+                                    Kimmanajemen.co.id – Pelatihan ISO dapat membantu perusahaan maupun para karyawan memahami lebih jauh mengenai International Organization for Standardization.
+                                </p>
+                                <a href="#services" class="text-blue-700 text-sm font-semibold hover:text-cyan-500 transition">
+                                    Read More »
+                                </a>
+                            </div>
+                        </div>
+                        <div class="px-6 py-3 border-t border-gray-100 text-xs text-gray-400">
+                            kim • 15/01/2023 • No Comments
                         </div>
                     </article>
 
                     <!-- BLOG 3 -->
-                    <article class="border border-gray-100 shadow-sm hover:shadow-lg transition">
-                        <img
-                            src="images/blog-3.jpg"
-                            alt="Ilustrasi peran konsultan ISO untuk perusahaan"
-                            class="w-full h-48 object-cover"
-                        >
-                        <div class="p-6">
-                            <p class="text-cyan-600 text-sm font-semibold mb-3">Konsultan</p>
-                            <h3 class="text-lg font-bold text-blue-900 mb-4">
-                                Penasaran Dengan Konsultan ISO?
-                            </h3>
-                            <p class="text-gray-500 text-sm leading-7 mb-5">
-                                Mengenal peran konsultan ISO dalam
-                                membantu perusahaan meningkatkan
-                                performa bisnis.
-                            </p>
-                            <a href="#process"
-                               class="text-blue-700 font-semibold hover:text-cyan-500 focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-700 rounded">
-                                Read More »
-                            </a>
+                    <article class="border border-gray-100 shadow-sm hover:shadow-lg transition flex flex-col justify-between">
+                        <div>
+                            <img src="images/blog-3.jpg" alt="Ilustrasi peran konsultan ISO untuk perusahaan" class="w-full h-48 object-cover">
+                            <div class="p-6">
+                                <p class="text-cyan-600 text-xs font-bold uppercase tracking-wider mb-2">Konsultan</p>
+                                <h3 class="text-lg font-bold text-blue-900 mb-3">
+                                    Penasaran Dengan Konsultan ISO? Simak Informasi Berikut Ini
+                                </h3>
+                                <p class="text-gray-500 text-sm leading-7 mb-5">
+                                    Kimmanajemen.co.id – Konsultan ISO atau International Organization for Standardization merupakan salah satu standar berskala internasional yang menjadi kebutuhan perusahaan.
+                                </p>
+                                <a href="#process" class="text-blue-700 text-sm font-semibold hover:text-cyan-500 transition">
+                                    Read More »
+                                </a>
+                            </div>
+                        </div>
+                        <div class="px-6 py-3 border-t border-gray-100 text-xs text-gray-400">
+                            kim • 14/01/2023 • No Comments
                         </div>
                     </article>
-
                 </div>
             </div>
         </section>
@@ -529,21 +490,16 @@
             <div class="max-w-7xl mx-auto px-6">
 
                 <div class="text-center mb-14">
-                    <p class="text-cyan-600 font-bold tracking-widest mb-3">
-                        OUR WORKFLOW
-                    </p>
+                    <p class="text-cyan-600 font-bold tracking-widest mb-3">OUR WORKFLOW</p>
                     <h2 class="text-3xl md:text-4xl font-bold text-blue-900">
                         Tahapan Proses Konsultasi Sistem Manajemen
                     </h2>
                 </div>
 
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-
                     <!-- ADMINISTRATION -->
                     <div class="bg-white p-8 shadow-sm border-t-4 border-blue-700">
-                        <h3 class="text-2xl font-bold text-blue-900 mb-7">
-                            Tahap Administrasi
-                        </h3>
+                        <h3 class="text-2xl font-bold text-blue-900 mb-7">Tahap Administrasi</h3>
                         <ol class="space-y-5">
                             <li class="flex gap-4 items-center">
                                 <span class="w-9 h-9 shrink-0 bg-blue-700 text-white flex items-center justify-center font-bold">1</span>
@@ -562,9 +518,7 @@
 
                     <!-- TECHNICAL -->
                     <div class="bg-white p-8 shadow-sm border-t-4 border-cyan-500">
-                        <h3 class="text-2xl font-bold text-blue-900 mb-7">
-                            Tahapan Teknis
-                        </h3>
+                        <h3 class="text-2xl font-bold text-blue-900 mb-7">Tahapan Teknis</h3>
                         <ul class="space-y-4">
                             <li class="border-b border-gray-100 pb-3">Penilaian kondisi awal (GAP Assessment)</li>
                             <li class="border-b border-gray-100 pb-3">Kick off meeting & pembentukan tim</li>
@@ -576,12 +530,11 @@
                             <li class="pb-1">Pendampingan Audit Sertifikasi oleh Badan Sertifikasi</li>
                         </ul>
                     </div>
-
                 </div>
             </div>
         </section>
 
-        <!-- ================= CONTACT ================= -->
+        <!-- ================= CONTACT CTA (ALAMAT RESMI JAKARTA & SURABAYA) ================= -->
         <section id="contact" class="py-20 bg-blue-900 text-white">
             <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
 
@@ -596,53 +549,111 @@
                         Konsultasikan kebutuhan sertifikasi ISO, pelatihan SDM, dan
                         standardisasi produk perusahaan Anda bersama tim ahli kami.
                     </p>
-                    <div class="space-y-3 text-sm text-blue-100">
-                        <p><strong class="text-white">Alamat:</strong> Jakarta, Indonesia</p>
-                        <p><strong class="text-white">Email:</strong> info@kimmanajemen.co.id</p>
-                        <p><strong class="text-white">Website:</strong> kimmanajemen.co.id</p>
+                    <div class="space-y-4 text-sm text-blue-100">
+                        <p>
+                            <strong class="text-white block">Jakarta Office:</strong>
+                            EightyEight@Kasablanka, Lantai 9, Unit A, Jl. Casablanca Kav. 88, Kel. Menteng Dalam, Kec. Tebet, Jakarta Selatan 12870
+                        </p>
+                        <p>
+                            <strong class="text-white block">Telepon & WhatsApp:</strong>
+                            +62 21 3970 1924 / +62 813 8455 0594
+                        </p>
+                        <p>
+                            <strong class="text-white block">Email:</strong>
+                            info@kimmanajemen.co.id / karya.inovasi.mutu@gmail.com
+                        </p>
                     </div>
                 </div>
 
-                <form action="#contact" class="bg-white text-gray-700 p-8 shadow-lg space-y-5">
-                    <h3 class="text-xl font-bold text-blue-900">Get a Company Profile & Consultation</h3>
-                    <div>
-                        <label for="nama" class="block text-sm font-semibold mb-2">Nama Lengkap</label>
-                        <input type="text" id="nama" name="nama" required placeholder="Masukkan nama Anda"
-                               class="w-full border border-gray-300 px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-blue-700">
+                <div class="bg-white text-gray-700 p-8 shadow-lg">
+                    <h3 class="text-xl font-bold text-blue-900 mb-3">Konsultasi & Pendaftaran</h3>
+                    <p class="text-sm text-gray-600 leading-7 mb-6">
+                        Tertarik mengikuti program pelatihan atau melakukan pendaftaran mahasiswa/peserta?
+                        Silakan menuju halaman pendaftaran resmi proyek kami.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="contact_us.html"
+                           class="text-center bg-blue-700 text-white px-6 py-3 font-semibold hover:bg-cyan-600 transition">
+                            Buka Form Pendaftaran
+                        </a>
+                        <a href="https://kimmanajemen.co.id/wp-content/uploads/2022/11/Company-Profile-PT-Karya-Inovasi-Mutu.pdf"
+                           target="_blank" rel="noopener noreferrer"
+                           class="text-center border border-blue-700 text-blue-700 px-6 py-3 font-semibold hover:bg-blue-50 transition">
+                            Unduh Company Profile
+                        </a>
                     </div>
-                    <div>
-                        <label for="email" class="block text-sm font-semibold mb-2">Email Perusahaan</label>
-                        <input type="email" id="email" name="email" required placeholder="nama@perusahaan.com"
-                               class="w-full border border-gray-300 px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-blue-700">
-                    </div>
-                    <div>
-                        <label for="layanan" class="block text-sm font-semibold mb-2">Kebutuhan Layanan</label>
-                        <select id="layanan" name="layanan"
-                                class="w-full border border-gray-300 px-4 py-3 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-blue-700">
-                            <option value="consulting">Management System Consulting (ISO)</option>
-                            <option value="training">Management System Training</option>
-                            <option value="standardization">Product Standardization</option>
-                            <option value="inspection">Inspection</option>
-                        </select>
-                    </div>
-                    <button type="submit"
-                            class="w-full bg-blue-700 text-white font-bold py-3 hover:bg-cyan-600 focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-blue-700 transition cursor-pointer">
-                        Kirim Permintaan
-                    </button>
-                </form>
+                </div>
 
             </div>
         </section>
 
     </main>
 
-    <!-- ================= FOOTER ================= -->
-    <footer class="bg-blue-950 text-gray-300 py-10 border-t border-blue-900">
-        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-4 text-sm">
-            <p>© 2026 PT. Karya Inovasi Mutu (KIM Consulting & Training). All Rights Reserved.</p>
-            <p>Recreated with Tailwind CSS — <span class="text-cyan-400 font-semibold">grantn.online</span></p>
+    <!-- ================= FOOTER KONSISTEN (DENGAN LINK FTI UNAI & UNAI) ================= -->
+    <footer class="bg-blue-950 text-blue-100 pt-14 pb-8 border-t border-blue-900">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-10 pb-10 border-b border-blue-900">
+
+            <!-- KOLOM 1: IDENTITAS PERUSAHAAN -->
+            <div>
+                <h3 class="text-white text-lg font-bold mb-4">PT. Karya Inovasi Mutu</h3>
+                <p class="text-sm leading-7 text-blue-200">
+                    Penyedia jasa konsultansi dan pelatihan sistem manajemen terpercaya
+                    dengan metode yang berfokus pada mutu, efektif, dan efisien.
+                </p>
+            </div>
+
+            <!-- KOLOM 2: NAVIGASI HALAMAN PROYEK -->
+            <div>
+                <h3 class="text-white text-lg font-bold mb-4">Navigasi Halaman</h3>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="index.html" class="hover:text-cyan-300 transition">Home</a></li>
+                    <li><a href="biodata.html" class="hover:text-cyan-300 transition">Biodata</a></li>
+                    <li><a href="contact_us.html" class="hover:text-cyan-300 transition">Contact Us</a></li>
+                    <li><a href="posts.html" class="hover:text-cyan-300 transition">Posts (API)</a></li>
+                    <li><a href="freepage.html" class="hover:text-cyan-300 transition">Free Page</a></li>
+                </ul>
+            </div>
+
+            <!-- KOLOM 3: TAUTAN EKSTERNAL WAJIB -->
+            <div>
+                <h3 class="text-white text-lg font-bold mb-4">Tautan Akademik</h3>
+                <ul class="space-y-2 text-sm">
+                    <li>
+                        <a href="https://fti.unai.edu/" target="_blank" rel="noopener noreferrer" class="text-cyan-300 hover:text-yellow-300 transition">
+                            Fakultas Teknologi Informasi (FTI UNAI) ↗
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://unai.edu/" target="_blank" rel="noopener noreferrer" class="text-cyan-300 hover:text-yellow-300 transition">
+                            Universitas Advent Indonesia (UNAI) ↗
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://kimmanajemen.co.id/" target="_blank" rel="noopener noreferrer" class="text-blue-200 hover:text-white transition">
+                            Referensi Asli: kimmanajemen.co.id ↗
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="max-w-7xl mx-auto px-6 pt-6 flex flex-col sm:flex-row justify-between items-center text-xs text-blue-300 gap-4">
+            <p>© 2026 PT. Karya Inovasi Mutu — Replikasi Final Project Web Development.</p>
+            <p>Built with HTML, JavaScript & Tailwind CSS.</p>
         </div>
     </footer>
+
+    <!-- SCRIPT MOBILE MENU -->
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () => {
+            const isHidden = mobileMenu.classList.toggle('hidden');
+            menuBtn.setAttribute('aria-expanded', String(!isHidden));
+        });
+    </script>
 
 </body>
 </html>

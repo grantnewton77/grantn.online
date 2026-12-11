@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biodata - PT Karya Inovasi Mutu</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-gray-50 text-gray-700 antialiased flex flex-col min-h-screen">
+
+    <!-- ================= TOP BAR ================= -->
+    <div class="bg-blue-950 text-blue-100 text-xs py-2 border-b border-blue-900">
+        <div class="max-w-7xl mx-auto px-5 flex flex-wrap justify-between items-center gap-2">
+            <div class="flex flex-wrap items-center gap-4">
+                <span>✉ info@kimmanajemen.co.id</span>
+                <span class="hidden sm:inline">☎ +62 21 3970 1924</span>
+            </div>
+            <div class="flex items-center gap-4 font-semibold">
+                <a href="https://fti.unai.edu/" target="_blank" rel="noopener noreferrer" class="text-cyan-300 hover:text-yellow-300 transition">FTI UNAI ↗</a>
+                <span class="text-blue-700">|</span>
+                <a href="https://unai.edu/" target="_blank" rel="noopener noreferrer" class="text-cyan-300 hover:text-yellow-300 transition">UNAI Website ↗</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= HEADER ================= -->
+    <header class="bg-white sticky top-0 z-50 shadow-sm border-b border-gray-100">
+        <nav aria-label="Navigasi Utama" class="max-w-7xl mx-auto px-5 py-4 flex justify-between items-center">
+            <a href="index.html">
+                <img src="images/Logo-PT-Karya-Inovasi-Mutu.png" alt="Logo PT Karya Inovasi Mutu" class="w-36 sm:w-44 md:w-48 h-auto object-contain">
+            </a>
+
+            <button id="menu-btn" type="button" aria-label="Buka Menu" aria-expanded="false"
+                    class="lg:hidden p-2 rounded-md text-blue-900 hover:bg-blue-50 focus:outline-none focus:ring-2 focus:ring-blue-700 transition">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </button>
+
+            <div class="hidden lg:flex items-center gap-x-6 text-sm font-semibold">
+                <a href="index.html" class="hover:text-blue-700 pb-1 transition">Home</a>
+                <a href="biodata.html" class="text-blue-700 border-b-2 border-blue-700 pb-1 transition">Biodata</a>
+                <a href="contact_us.html" class="hover:text-blue-700 pb-1 transition">Contact Us</a>
+                <a href="posts.html" class="hover:text-blue-700 pb-1 transition">Posts</a>
+                <a href="freepage.html" class="hover:text-blue-700 pb-1 transition">Free Page</a>
+                <a href="https://kimmanajemen.co.id/wp-content/uploads/2022/11/Company-Profile-PT-Karya-Inovasi-Mutu.pdf"
+                   target="_blank" rel="noopener noreferrer"
+                   class="bg-blue-700 text-white px-5 py-3 hover:bg-cyan-600 transition">Get a profile</a>
+            </div>
+        </nav>
+
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-gray-100 px-5 py-4 space-y-3 text-sm font-semibold shadow-md">
+            <a href="index.html" class="block hover:text-blue-700 py-2 border-b border-gray-50">Home</a>
+            <a href="biodata.html" class="block text-blue-700 py-2 border-b border-gray-50">Biodata</a>
+            <a href="contact_us.html" class="block hover:text-blue-700 py-2 border-b border-gray-50">Contact Us</a>
+            <a href="posts.html" class="block hover:text-blue-700 py-2 border-b border-gray-50">Posts</a>
+            <a href="freepage.html" class="block hover:text-blue-700 py-2 border-b border-gray-50">Free Page</a>
+        </div>
+    </header>
+
+    <!-- ================= KONTEN BIODATA ================= -->
+    <main class="flex-grow py-16">
+        <div class="max-w-5xl mx-auto px-6">
+
+            <div class="text-center mb-12">
+                <p class="text-cyan-600 text-xs font-bold tracking-widest uppercase mb-2">DEVELOPER PROFILE</p>
+                <h1 class="text-3xl md:text-4xl font-bold text-blue-900">Biodata Mahasiswa</h1>
+            </div>
+
+            <!-- KARTU BIODATA & FOTO -->
+            <div class="bg-white shadow-md border border-gray-100 p-8 md:p-10 grid grid-cols-1 md:grid-cols-3 gap-8 items-center mb-12">
+                <!-- FOTO DIRI (GANTI images/profile.jpg DENGAN FOTO KAMU) -->
+                <div class="flex justify-center">
+                    <img src="images/profile.jpeg" alt="Foto Profil Mahasiswa"
+                         class="w-56 h-56 object-cover rounded-lg shadow-md border-4 border-blue-50">
+                </div>
+
+                <!-- INFORMASI PRIBADI -->
+                <div class="md:col-span-2 space-y-4">
+                    <h2 class="text-2xl font-bold text-blue-900 border-b border-gray-100 pb-3">Informasi Pribadi</h2>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm">
+                        <div>
+                            <p class="text-gray-400 font-semibold">Nama Lengkap</p>
+                            <p class="text-base font-bold text-gray-800">Grant Newton</p>
+                        </div>
+                        <div>
+                            <p class="text-gray-400 font-semibold">Student ID (NIM)</p>
+                            <p class="text-base font-bold text-gray-800">2581030</p>
+                        </div>
+                        <div>
+                            <p class="text-gray-400 font-semibold">Fakultas / Jurusan</p>
+                            <p class="text-base font-bold text-gray-800">Fakultas Teknologi Informasi (FTI)</p>
+                        </div>
+                        <div>
+                            <p class="text-gray-400 font-semibold">Hobi</p>
+                            <p class="text-base font-bold text-gray-800">[Contoh: Nonton Film, Menggambar, Olahraga]</p>
+                        </div>
+                    </div>
+
+                    <div class="pt-2">
+                        <p class="text-gray-400 text-sm font-semibold mb-2">Skills</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-blue-50 text-blue-700 text-xs font-bold px-3 py-1.5 rounded">HTML5</span>
+                            <span class="bg-blue-50 text-blue-700 text-xs font-bold px-3 py-1.5 rounded">CSS3 & Tailwind CSS</span>
+                            <span class="bg-blue-50 text-blue-700 text-xs font-bold px-3 py-1.5 rounded">JavaScript</span>
+                            <span class="bg-blue-50 text-blue-700 text-xs font-bold px-3 py-1.5 rounded">Git & GitHub</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TESTIMONIAL / REFLEKSI KELAS -->
+            <section class="bg-blue-900 text-white p-8 md:p-10 shadow-md border-l-8 border-yellow-400">
+                <p class="text-cyan-300 text-xs font-bold tracking-widest uppercase mb-2">COURSE REFLECTION & TESTIMONIAL</p>
+                <h2 class="text-2xl font-bold mb-4">Pengalaman & Pelajaran Berharga di Kelas Web Development</h2>
+                <p class="text-blue-100 leading-8 mb-4">
+                    Selama mengikuti mata kuliah pengembangan web ini, saya belajar bagaimana membangun tampilan website modern secara terstruktur mulai dari HTML semantik, styling responsif dengan pendekatan mobile-first menggunakan Tailwind CSS, hingga menambahkan interaktivitas dan validasi data menggunakan JavaScript.
+                </p>
+                <p class="text-blue-100 leading-8">
+                    Tantangan terbesar bagi saya adalah menyesuaikan tata letak halaman perusahaan agar tetap rapi dan nyaman dibaca di berbagai ukuran layar (smartphone, tablet, maupun desktop). Melalui proyek replikasi website PT. Karya Inovasi Mutu ini, cara pandang saya terhadap web development berubah—bahwa membuat website bukan sekadar menulis kode, melainkan memperhatikan detail pengalaman pengguna dan konsistensi desain di setiap halaman.
+                </p>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="bg-blue-950 text-blue-100 pt-14 pb-8 border-t border-blue-900">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-10 pb-10 border-b border-blue-900">
+            <div>
+                <h3 class="text-white text-lg font-bold mb-4">PT. Karya Inovasi Mutu</h3>
+                <p class="text-sm leading-7 text-blue-200">
+                    Penyedia jasa konsultansi dan pelatihan sistem manajemen terpercaya dengan metode yang berfokus pada mutu, efektif, dan efisien.
+                </p>
+            </div>
+            <div>
+                <h3 class="text-white text-lg font-bold mb-4">Navigasi Halaman</h3>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="index.html" class="hover:text-cyan-300 transition">Home</a></li>
+                    <li><a href="biodata.html" class="hover:text-cyan-300 transition">Biodata</a></li>
+                    <li><a href="contact_us.html" class="hover:text-cyan-300 transition">Contact Us</a></li>
+                    <li><a href="posts.html" class="hover:text-cyan-300 transition">Posts (API)</a></li>
+                    <li><a href="freepage.html" class="hover:text-cyan-300 transition">Free Page</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="text-white text-lg font-bold mb-4">Tautan Akademik</h3>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="https://fti.unai.edu/" target="_blank" rel="noopener noreferrer" class="text-cyan-300 hover:text-yellow-300 transition">Fakultas Teknologi Informasi (FTI UNAI) ↗</a></li>
+                    <li><a href="https://unai.edu/" target="_blank" rel="noopener noreferrer" class="text-cyan-300 hover:text-yellow-300 transition">Universitas Advent Indonesia (UNAI) ↗</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-6 pt-6 flex flex-col sm:flex-row justify-between items-center text-xs text-blue-300 gap-4">
+            <p>© 2026 PT. Karya Inovasi Mutu — Replikasi Final Project Web Development.</p>
+            <p>Built with HTML, JavaScript & Tailwind CSS.</p>
+        </div>
+    </footer>
+
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        menuBtn.addEventListener('click', () => {
+            const isHidden = mobileMenu.classList.toggle('hidden');
+            menuBtn.setAttribute('aria-expanded', String(!isHidden));
+        });
+    </script>
+</body>
+</html>
