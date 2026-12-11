@@ -27,7 +27,7 @@
     <!-- ================= HEADER ================= -->
     <header class="bg-white sticky top-0 z-50 shadow-sm border-b border-gray-100">
         <nav aria-label="Navigasi Utama" class="max-w-7xl mx-auto px-5 py-4 flex justify-between items-center">
-            <a href="index.html">
+            <a href="index.html" class="focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-700 rounded">
                 <img src="images/Logo-PT-Karya-Inovasi-Mutu.png" alt="Logo PT Karya Inovasi Mutu" class="w-36 sm:w-44 md:w-48 h-auto object-contain">
             </a>
 
@@ -46,7 +46,7 @@
                 <a href="freepage.html" class="hover:text-blue-700 pb-1 transition">Free Page</a>
                 <a href="https://kimmanajemen.co.id/wp-content/uploads/2022/11/Company-Profile-PT-Karya-Inovasi-Mutu.pdf"
                    target="_blank" rel="noopener noreferrer"
-                   class="bg-blue-700 text-white px-5 py-3 hover:bg-cyan-600 transition">Get a profile</a>
+                   class="bg-blue-700 text-white px-5 py-3 hover:bg-cyan-600 focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-blue-700 transition">Get a profile</a>
             </div>
         </nav>
 
@@ -56,6 +56,11 @@
             <a href="contact_us.html" class="block hover:text-blue-700 py-2 border-b border-gray-50">Contact Us</a>
             <a href="posts.html" class="block hover:text-blue-700 py-2 border-b border-gray-50">Posts</a>
             <a href="freepage.html" class="block hover:text-blue-700 py-2 border-b border-gray-50">Free Page</a>
+            <a href="https://kimmanajemen.co.id/wp-content/uploads/2022/11/Company-Profile-PT-Karya-Inovasi-Mutu.pdf"
+               target="_blank" rel="noopener noreferrer"
+               class="block text-center bg-blue-700 text-white px-5 py-3 hover:bg-cyan-600 transition">
+                Get a profile
+            </a>
         </div>
     </header>
 
@@ -94,7 +99,7 @@
                         </div>
                         <div>
                             <p class="text-gray-400 font-semibold">Hobi</p>
-                            <p class="text-base font-bold text-gray-800">[Contoh: Nonton Film, Menggambar, Olahraga]</p>
+                            <p class="text-base font-bold text-gray-800">Nonton Film, Olahraga, Bermain Game</p>
                         </div>
                     </div>
 
@@ -113,12 +118,15 @@
             <!-- TESTIMONIAL / REFLEKSI KELAS -->
             <section class="bg-blue-900 text-white p-8 md:p-10 shadow-md border-l-8 border-yellow-400">
                 <p class="text-cyan-300 text-xs font-bold tracking-widest uppercase mb-2">COURSE REFLECTION & TESTIMONIAL</p>
-                <h2 class="text-2xl font-bold mb-4">Pengalaman & Pelajaran Berharga di Kelas Web Development</h2>
+                <h2 class="text-2xl font-bold mb-4">Jujur, Awalnya Saya Banyak Bingung</h2>
                 <p class="text-blue-100 leading-8 mb-4">
-                    Selama mengikuti mata kuliah pengembangan web ini, saya belajar bagaimana membangun tampilan website modern secara terstruktur mulai dari HTML semantik, styling responsif dengan pendekatan mobile-first menggunakan Tailwind CSS, hingga menambahkan interaktivitas dan validasi data menggunakan JavaScript.
+                    Kalau mau jujur, di awal kelas ini saya cukup kewalahan. Saya belum benar-benar paham konsep dasarnya, misalnya kenapa satu tag harus ada di dalam tag lain, apa bedanya class Tailwind dengan CSS biasa, atau kenapa layout saya tiba-tiba berantakan cuma karena kurang satu div. Karena takut tidak sempat selesai, saya jadi sering minta bantuan AI. Banyak bagian kode di proyek ini, terutama JavaScript-nya, awalnya saya dapat dari AI dan langsung saya tempel.
+                </p>
+                <p class="text-blue-100 leading-8 mb-4">
+                    Masalahnya baru terasa waktu ada yang error. Contohnya menu hamburger di tampilan HP. Saya klik berkali-kali tapi menunya tidak muncul, dan saya tidak tahu harus cek dari mana karena memang tidak paham kodenya. Akhirnya saya paksa diri untuk baca pelan-pelan baris per baris, buka console di browser, dan tanya ke AI bukan cuma minta jawaban, tapi minta dijelaskan kenapa kodenya ditulis seperti itu. Dari situ saya baru ngerti hubungan antara id di HTML, getElementById, dan class "hidden" yang ditambah atau dihapus waktu tombol diklik. Rasanya senang sekali waktu menunya akhirnya bisa terbuka.
                 </p>
                 <p class="text-blue-100 leading-8">
-                    Tantangan terbesar bagi saya adalah menyesuaikan tata letak halaman perusahaan agar tetap rapi dan nyaman dibaca di berbagai ukuran layar (smartphone, tablet, maupun desktop). Melalui proyek replikasi website PT. Karya Inovasi Mutu ini, cara pandang saya terhadap web development berubah—bahwa membuat website bukan sekadar menulis kode, melainkan memperhatikan detail pengalaman pengguna dan konsistensi desain di setiap halaman.
+                    Saya sadar saya masih bergantung pada AI dan itu jadi catatan buat diri saya sendiri. Tapi kelas ini mengubah cara saya memakainya. Sekarang saya coba pakai AI untuk belajar, bukan cuma untuk menyelesaikan tugas. Hal kecil seperti berhasil push ke GitHub pertama kali, lalu melihat website saya bisa dibuka di HP lewat domain sendiri, bikin saya lebih percaya diri. Ke depan saya mau lebih banyak latihan nulis kode sendiri dulu sebelum minta bantuan.
                 </p>
             </section>
 
@@ -149,6 +157,7 @@
                 <ul class="space-y-2 text-sm">
                     <li><a href="https://fti.unai.edu/" target="_blank" rel="noopener noreferrer" class="text-cyan-300 hover:text-yellow-300 transition">Fakultas Teknologi Informasi (FTI UNAI) ↗</a></li>
                     <li><a href="https://unai.edu/" target="_blank" rel="noopener noreferrer" class="text-cyan-300 hover:text-yellow-300 transition">Universitas Advent Indonesia (UNAI) ↗</a></li>
+                    <li><a href="https://kimmanajemen.co.id/" target="_blank" rel="noopener noreferrer" class="text-blue-200 hover:text-white transition">Referensi Asli: kimmanajemen.co.id ↗</a></li>
                 </ul>
             </div>
         </div>
