@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us & Student Registration - PT Karya Inovasi Mutu</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-gray-50 text-gray-700 antialiased flex flex-col min-h-screen">
+
+    <!-- ================= TOP BAR ================= -->
+    <div class="bg-blue-950 text-blue-100 text-xs py-2 border-b border-blue-900">
+        <div class="max-w-7xl mx-auto px-5 flex flex-wrap justify-between items-center gap-2">
+            <div class="flex flex-wrap items-center gap-4">
+                <span>✉ info@kimmanajemen.co.id</span>
+                <span class="hidden sm:inline">☎ +62 21 3970 1924</span>
+            </div>
+            <div class="flex items-center gap-4 font-semibold">
+                <a href="https://fti.unai.edu/" target="_blank" rel="noopener noreferrer" class="text-cyan-300 hover:text-yellow-300 transition">FTI UNAI ↗</a>
+                <span class="text-blue-700">|</span>
+                <a href="https://unai.edu/" target="_blank" rel="noopener noreferrer" class="text-cyan-300 hover:text-yellow-300 transition">UNAI Website ↗</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= HEADER ================= -->
+    <header class="bg-white sticky top-0 z-50 shadow-sm border-b border-gray-100">
+        <nav aria-label="Navigasi Utama" class="max-w-7xl mx-auto px-5 py-4 flex justify-between items-center">
+            <a href="index.html" class="focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-700 rounded">
+                <img src="images/Logo-PT-Karya-Inovasi-Mutu.png" alt="Logo PT Karya Inovasi Mutu" class="w-36 sm:w-44 md:w-48 h-auto object-contain">
+            </a>
+
+            <button id="menu-btn" type="button" aria-label="Buka Menu" aria-expanded="false"
+                    class="lg:hidden p-2 rounded-md text-blue-900 hover:bg-blue-50 focus:outline-none focus:ring-2 focus:ring-blue-700 transition">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </button>
+
+            <div class="hidden lg:flex items-center gap-x-6 text-sm font-semibold">
+                <a href="index.html" class="hover:text-blue-700 pb-1 transition">Home</a>
+                <a href="biodata.html" class="hover:text-blue-700 pb-1 transition">Biodata</a>
+                <a href="contact_us.html" class="text-blue-700 border-b-2 border-blue-700 pb-1 transition">Contact Us</a>
+                <a href="posts.html" class="hover:text-blue-700 pb-1 transition">Posts</a>
+                <a href="freepage.html" class="hover:text-blue-700 pb-1 transition">Free Page</a>
+                <a href="https://kimmanajemen.co.id/wp-content/uploads/2022/11/Company-Profile-PT-Karya-Inovasi-Mutu.pdf"
+                   target="_blank" rel="noopener noreferrer"
+                   class="bg-blue-700 text-white px-5 py-3 hover:bg-cyan-600 focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-blue-700 transition">Get a profile</a>
+            </div>
+        </nav>
+
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-gray-100 px-5 py-4 space-y-3 text-sm font-semibold shadow-md">
+            <a href="index.html" class="block hover:text-blue-700 py-2 border-b border-gray-50">Home</a>
+            <a href="biodata.html" class="block hover:text-blue-700 py-2 border-b border-gray-50">Biodata</a>
+            <a href="contact_us.html" class="block text-blue-700 py-2 border-b border-gray-50">Contact Us</a>
+            <a href="posts.html" class="block hover:text-blue-700 py-2 border-b border-gray-50">Posts</a>
+            <a href="freepage.html" class="block hover:text-blue-700 py-2 border-b border-gray-50">Free Page</a>
+            <a href="https://kimmanajemen.co.id/wp-content/uploads/2022/11/Company-Profile-PT-Karya-Inovasi-Mutu.pdf"
+               target="_blank" rel="noopener noreferrer"
+               class="block text-center bg-blue-700 text-white px-5 py-3 hover:bg-cyan-600 transition">
+                Get a profile
+            </a>
+        </div>
+    </header>
+
+    <!-- ================= KONTEN STUDENT REGISTRATION FORM ================= -->
+    <main class="flex-grow py-16">
+        <div class="max-w-4xl mx-auto px-6">
+
+            <div class="text-center mb-10">
+                <p class="text-cyan-600 text-xs font-bold tracking-widest uppercase mb-2">TRAINING & CONSULTATION REGISTRATION</p>
+                <h1 class="text-3xl md:text-4xl font-bold text-blue-900 mb-3">Student Registration Form</h1>
+                <p class="text-gray-600 text-sm max-w-xl mx-auto">
+                    Silakan lengkapi formulir pendaftaran peserta pelatihan manajemen & sertifikasi ISO di bawah ini.
+                    <em>(Catatan: Gunakan data contoh fiktif untuk keperluan demonstrasi form).</em>
+                </p>
+            </div>
+
+            <!-- PESAN FEEDBACK (ERROR / SUCCESS) -->
+            <div id="form-feedback" class="hidden mb-6 p-4 rounded-lg border text-sm font-medium"></div>
+
+            <!-- FORM UTAMA -->
+            <form id="registration-form" novalidate class="bg-white shadow-md border border-gray-100 p-8 md:p-10 space-y-6">
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <!-- 1. FULL NAME -->
+                    <div>
+                        <label for="fullName" class="block text-sm font-bold text-blue-900 mb-2">
+                            Full Name <span class="text-red-500">*</span>
+                        </label>
+                        <input type="text" id="fullName" name="fullName" placeholder="Contoh: Budi Santoso"
+                               class="w-full border border-gray-300 rounded px-4 py-3 text-sm focus:outline-none focus:border-blue-700 focus:ring-2 focus:ring-blue-200 transition">
+                        <p id="err-fullName" class="text-red-600 text-xs mt-1 hidden"></p>
+                    </div>
+
+                    <!-- 2. STUDENT ID (NIM) -->
+                    <div>
+                        <label for="nim" class="block text-sm font-bold text-blue-900 mb-2">
+                            Student ID (NIM) <span class="text-red-500">*</span>
+                        </label>
+                        <input type="text" id="nim" name="nim" placeholder="Contoh: 2381030"
+                               class="w-full border border-gray-300 rounded px-4 py-3 text-sm focus:outline-none focus:border-blue-700 focus:ring-2 focus:ring-blue-200 transition">
+                        <p id="err-nim" class="text-red-600 text-xs mt-1 hidden"></p>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <!-- 3. EMAIL ADDRESS -->
+                    <div>
+                        <label for="email" class="block text-sm font-bold text-blue-900 mb-2">
+                            Email Address <span class="text-red-500">*</span>
+                        </label>
+                        <input type="email" id="email" name="email" placeholder="Contoh: budi@example.com"
+                               class="w-full border border-gray-300 rounded px-4 py-3 text-sm focus:outline-none focus:border-blue-700 focus:ring-2 focus:ring-blue-200 transition">
+                        <p id="err-email" class="text-red-600 text-xs mt-1 hidden"></p>
+                    </div>
+
+                    <!-- 4. FACULTY / MAJOR (DROPDOWN) -->
+                    <div>
+                        <label for="faculty" class="block text-sm font-bold text-blue-900 mb-2">
+                            Faculty / Major <span class="text-red-500">*</span>
+                        </label>
+                        <select id="faculty" name="faculty"
+                                class="w-full border border-gray-300 rounded px-4 py-3 text-sm bg-white focus:outline-none focus:border-blue-700 focus:ring-2 focus:ring-blue-200 transition">
+                            <option value="">-- Pilih Fakultas / Jurusan --</option>
+                            <option value="FTI - Teknik Informatika">FTI - Teknik Informatika</option>
+                            <option value="FTI - Sistem Informasi">FTI - Sistem Informasi</option>
+                            <option value="FE - Manajemen">FE - Manajemen</option>
+                            <option value="FE - Akuntansi">FE - Akuntansi</option>
+                            <option value="FIK - Ilmu Keperawatan">FIK - Ilmu Keperawatan</option>
+                            <option value="FKIP - Pendidikan">FKIP - Pendidikan</option>
+                        </select>
+                        <p id="err-faculty" class="text-red-600 text-xs mt-1 hidden"></p>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <!-- 5. DATE OF BIRTH -->
+                    <div>
+                        <label for="dob" class="block text-sm font-bold text-blue-900 mb-2">
+                            Date of Birth <span class="text-red-500">*</span>
+                        </label>
+                        <input type="date" id="dob" name="dob"
+                               class="w-full border border-gray-300 rounded px-4 py-3 text-sm focus:outline-none focus:border-blue-700 focus:ring-2 focus:ring-blue-200 transition">
+                        <p id="err-dob" class="text-red-600 text-xs mt-1 hidden"></p>
+                    </div>
+
+                    <!-- 6. PHONE NUMBER -->
+                    <div>
+                        <label for="phone" class="block text-sm font-bold text-blue-900 mb-2">
+                            Phone Number <span class="text-red-500">*</span>
+                        </label>
+                        <input type="text" id="phone" name="phone" placeholder="Minimal 10 digit angka (Contoh: 081234567890)"
+                               class="w-full border border-gray-300 rounded px-4 py-3 text-sm focus:outline-none focus:border-blue-700 focus:ring-2 focus:ring-blue-200 transition">
+                        <p id="err-phone" class="text-red-600 text-xs mt-1 hidden"></p>
+                    </div>
+                </div>
+
+                <!-- 7. GENDER (RADIO BUTTONS) -->
+                <div>
+                    <span class="block text-sm font-bold text-blue-900 mb-2">
+                        Gender <span class="text-red-500">*</span>
+                    </span>
+                    <div class="flex flex-wrap gap-6 pt-1">
+                        <label class="inline-flex items-center gap-2 cursor-pointer text-sm">
+                            <input type="radio" name="gender" value="Male"
+                                   class="w-4 h-4 accent-blue-700 focus:ring-2 focus:ring-blue-300">
+                            <span>Male</span>
+                        </label>
+                        <label class="inline-flex items-center gap-2 cursor-pointer text-sm">
+                            <input type="radio" name="gender" value="Female"
+                                   class="w-4 h-4 accent-blue-700 focus:ring-2 focus:ring-blue-300">
+                            <span>Female</span>
+                        </label>
+                    </div>
+                    <p id="err-gender" class="text-red-600 text-xs mt-1 hidden"></p>
+                </div>
+
+                <!-- 8. ADDRESS (TEXTAREA) -->
+                <div>
+                    <label for="address" class="block text-sm font-bold text-blue-900 mb-2">
+                        Address <span class="text-red-500">*</span>
+                    </label>
+                    <textarea id="address" name="address" rows="3" placeholder="Masukkan alamat lengkap tempat tinggal"
+                              class="w-full border border-gray-300 rounded px-4 py-3 text-sm focus:outline-none focus:border-blue-700 focus:ring-2 focus:ring-blue-200 transition"></textarea>
+                    <p id="err-address" class="text-red-600 text-xs mt-1 hidden"></p>
+                </div>
+
+                <!-- SUBMIT BUTTON -->
+                <div class="pt-2">
+                    <button type="submit"
+                            class="w-full sm:w-auto bg-blue-700 text-white font-bold px-8 py-3.5 rounded hover:bg-cyan-600 active:scale-95 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-700 transition cursor-pointer">
+                        Submit Registration
+                    </button>
+                </div>
+
+            </form>
+        </div>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="bg-blue-950 text-blue-100 pt-14 pb-8 border-t border-blue-900">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-10 pb-10 border-b border-blue-900">
+            <div>
+                <h3 class="text-white text-lg font-bold mb-4">PT. Karya Inovasi Mutu</h3>
+                <p class="text-sm leading-7 text-blue-200">
+                    Penyedia jasa konsultansi dan pelatihan sistem manajemen terpercaya dengan metode yang berfokus pada mutu, efektif, dan efisien.
+                </p>
+            </div>
+            <div>
+                <h3 class="text-white text-lg font-bold mb-4">Navigasi Halaman</h3>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="index.html" class="hover:text-cyan-300 transition">Home</a></li>
+                    <li><a href="biodata.html" class="hover:text-cyan-300 transition">Biodata</a></li>
+                    <li><a href="contact_us.html" class="hover:text-cyan-300 transition">Contact Us</a></li>
+                    <li><a href="posts.html" class="hover:text-cyan-300 transition">Posts (API)</a></li>
+                    <li><a href="freepage.html" class="hover:text-cyan-300 transition">Free Page</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="text-white text-lg font-bold mb-4">Tautan Akademik</h3>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="https://fti.unai.edu/" target="_blank" rel="noopener noreferrer" class="text-cyan-300 hover:text-yellow-300 transition">Fakultas Teknologi Informasi (FTI UNAI) ↗</a></li>
+                    <li><a href="https://unai.edu/" target="_blank" rel="noopener noreferrer" class="text-cyan-300 hover:text-yellow-300 transition">Universitas Advent Indonesia (UNAI) ↗</a></li>
+                    <li><a href="https://kimmanajemen.co.id/" target="_blank" rel="noopener noreferrer" class="text-blue-200 hover:text-white transition">Referensi Asli: kimmanajemen.co.id ↗</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-6 pt-6 flex flex-col sm:flex-row justify-between items-center text-xs text-blue-300 gap-4">
+            <p>© 2026 PT. Karya Inovasi Mutu — Replikasi Final Project Web Development.</p>
+            <p>Built with HTML, JavaScript & Tailwind CSS.</p>
+        </div>
+    </footer>
+
+    <!-- ================= JAVASCRIPT MENU & VALIDASI FORM ================= -->
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        menuBtn.addEventListener('click', () => {
+            const isHidden = mobileMenu.classList.toggle('hidden');
+            menuBtn.setAttribute('aria-expanded', String(!isHidden));
+        });
+
+        const form = document.getElementById('registration-form');
+        const feedbackBox = document.getElementById('form-feedback');
+
+        function setFieldError(id, message) {
+            const errEl = document.getElementById('err-' + id);
+            const inputEl = document.getElementById(id);
+            if (message) {
+                errEl.textContent = message;
+                errEl.classList.remove('hidden');
+                if (inputEl) inputEl.classList.add('border-red-500');
+            } else {
+                errEl.textContent = '';
+                errEl.classList.add('hidden');
+                if (inputEl) inputEl.classList.remove('border-red-500');
+            }
+        }
+
+        form.addEventListener('submit', function (e) {
+            e.preventDefault();
+            let isValid = true;
+
+            const fullName = document.getElementById('fullName').value.trim();
+            const nim = document.getElementById('nim').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const faculty = document.getElementById('faculty').value;
+            const dob = document.getElementById('dob').value;
+            const phone = document.getElementById('phone').value.trim();
+            const genderChecked = document.querySelector('input[name="gender"]:checked');
+            const address = document.getElementById('address').value.trim();
+
+            if (!fullName) {
+                setFieldError('fullName', 'Full Name wajib diisi.');
+                isValid = false;
+            } else {
+                setFieldError('fullName', '');
+            }
+
+            if (!nim) {
+                setFieldError('nim', 'Student ID (NIM) wajib diisi.');
+                isValid = false;
+            } else {
+                setFieldError('nim', '');
+            }
+
+            const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!email) {
+                setFieldError('email', 'Email Address wajib diisi.');
+                isValid = false;
+            } else if (!emailPattern.test(email)) {
+                setFieldError('email', 'Format email tidak valid (contoh: nama@domain.com).');
+                isValid = false;
+            } else {
+                setFieldError('email', '');
+            }
+
+            if (!faculty) {
+                setFieldError('faculty', 'Silakan pilih Faculty / Major.');
+                isValid = false;
+            } else {
+                setFieldError('faculty', '');
+            }
+
+            if (!dob) {
+                setFieldError('dob', 'Date of Birth wajib dipilih.');
+                isValid = false;
+            } else {
+                setFieldError('dob', '');
+            }
+
+            const numericPattern = /^[0-9]+$/;
+            if (!phone) {
+                setFieldError('phone', 'Phone Number wajib diisi.');
+                isValid = false;
+            } else if (!numericPattern.test(phone)) {
+                setFieldError('phone', 'Phone Number hanya boleh berisi angka (0-9).');
+                isValid = false;
+            } else if (phone.length < 10) {
+                setFieldError('phone', 'Phone Number minimal harus 10 digit angka.');
+                isValid = false;
+            } else {
+                setFieldError('phone', '');
+            }
+
+            if (!genderChecked) {
+                setFieldError('gender', 'Silakan pilih Gender (Male / Female).');
+                isValid = false;
+            } else {
+                setFieldError('gender', '');
+            }
+
+            if (!address) {
+                setFieldError('address', 'Address wajib diisi.');
+                isValid = false;
+            } else {
+                setFieldError('address', '');
+            }
+
+            feedbackBox.classList.remove('hidden', 'bg-red-50', 'border-red-300', 'text-red-700', 'bg-green-50', 'border-green-300', 'text-green-800');
+
+            if (!isValid) {
+                feedbackBox.classList.add('bg-red-50', 'border-red-300', 'text-red-700');
+                feedbackBox.textContent = 'Pendaftaran belum dapat diproses. Harap periksa dan lengkapi kolom yang ditandai merah di bawah ini.';
+                feedbackBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            } else {
+                feedbackBox.classList.add('bg-green-50', 'border-green-300', 'text-green-800');
+                feedbackBox.textContent = 'Validation successful—this is a demonstration form.';
+                form.reset();
+                feedbackBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            }
+        });
+    </script>
+</body>
+</html>
