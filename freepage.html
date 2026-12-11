@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ISO Readiness & Gallery - PT Karya Inovasi Mutu</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-gray-50 text-gray-700 antialiased flex flex-col min-h-screen">
+
+    <!-- ================= TOP BAR ================= -->
+    <div class="bg-blue-950 text-blue-100 text-xs py-2 border-b border-blue-900">
+        <div class="max-w-7xl mx-auto px-5 flex flex-wrap justify-between items-center gap-2">
+            <div class="flex flex-wrap items-center gap-4">
+                <span>✉ info@kimmanajemen.co.id</span>
+                <span class="hidden sm:inline">☎ +62 21 3970 1924</span>
+            </div>
+            <div class="flex items-center gap-4 font-semibold">
+                <a href="https://fti.unai.edu/" target="_blank" rel="noopener noreferrer" class="text-cyan-300 hover:text-yellow-300 transition">FTI UNAI ↗</a>
+                <span class="text-blue-700">|</span>
+                <a href="https://unai.edu/" target="_blank" rel="noopener noreferrer" class="text-cyan-300 hover:text-yellow-300 transition">UNAI Website ↗</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= HEADER ================= -->
+    <header class="bg-white sticky top-0 z-50 shadow-sm border-b border-gray-100">
+        <nav aria-label="Navigasi Utama" class="max-w-7xl mx-auto px-5 py-4 flex justify-between items-center">
+            <a href="index.html" class="focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-700 rounded">
+                <img src="images/Logo-PT-Karya-Inovasi-Mutu.png" alt="Logo PT Karya Inovasi Mutu" class="w-36 sm:w-44 md:w-48 h-auto object-contain">
+            </a>
+
+            <button id="menu-btn" type="button" aria-label="Buka Menu" aria-expanded="false"
+                    class="lg:hidden p-2 rounded-md text-blue-900 hover:bg-blue-50 focus:outline-none focus:ring-2 focus:ring-blue-700 transition">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </button>
+
+            <div class="hidden lg:flex items-center gap-x-6 text-sm font-semibold">
+                <a href="index.html" class="hover:text-blue-700 pb-1 transition">Home</a>
+                <a href="biodata.html" class="hover:text-blue-700 pb-1 transition">Biodata</a>
+                <a href="contact_us.html" class="hover:text-blue-700 pb-1 transition">Contact Us</a>
+                <a href="posts.html" class="hover:text-blue-700 pb-1 transition">Posts</a>
+                <a href="freepage.html" class="text-blue-700 border-b-2 border-blue-700 pb-1 transition">Free Page</a>
+                <a href="https://kimmanajemen.co.id/wp-content/uploads/2022/11/Company-Profile-PT-Karya-Inovasi-Mutu.pdf"
+                   target="_blank" rel="noopener noreferrer"
+                   class="bg-blue-700 text-white px-5 py-3 hover:bg-cyan-600 focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-blue-700 transition">Get a profile</a>
+            </div>
+        </nav>
+
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-gray-100 px-5 py-4 space-y-3 text-sm font-semibold shadow-md">
+            <a href="index.html" class="block hover:text-blue-700 py-2 border-b border-gray-50">Home</a>
+            <a href="biodata.html" class="block hover:text-blue-700 py-2 border-b border-gray-50">Biodata</a>
+            <a href="contact_us.html" class="block hover:text-blue-700 py-2 border-b border-gray-50">Contact Us</a>
+            <a href="posts.html" class="block hover:text-blue-700 py-2 border-b border-gray-50">Posts</a>
+            <a href="freepage.html" class="block text-blue-700 py-2 border-b border-gray-50">Free Page</a>
+            <a href="https://kimmanajemen.co.id/wp-content/uploads/2022/11/Company-Profile-PT-Karya-Inovasi-Mutu.pdf"
+               target="_blank" rel="noopener noreferrer"
+               class="block text-center bg-blue-700 text-white px-5 py-3 hover:bg-cyan-600 transition">
+                Get a profile
+            </a>
+        </div>
+    </header>
+
+    <!-- ================= KONTEN CREATIVE SPACE ================= -->
+    <main class="flex-grow py-16">
+        <div class="max-w-6xl mx-auto px-6 space-y-16">
+
+            <!-- BAGIAN 1: SIMULASI KESIAPAN SERTIFIKASI ISO -->
+            <section class="bg-white shadow-md border border-gray-100 p-8 md:p-10 rounded-lg">
+                <div class="max-w-2xl mb-8">
+                    <p class="text-cyan-600 text-xs font-bold tracking-widest uppercase mb-2">INTERACTIVE ISO SELF-ASSESSMENT</p>
+                    <h1 class="text-3xl font-bold text-blue-900 mb-3">Cek Kesiapan Sertifikasi ISO Perusahaan Anda</h1>
+                    <p class="text-sm text-gray-600 leading-7">
+                        Centang tahapan manajemen mutu yang sudah diterapkan di organisasi Anda untuk melihat estimasi skor kesiapan sebelum menjalani GAP Assessment bersama tim konsultan PT. Karya Inovasi Mutu.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-8" id="iso-checklist">
+                    <label class="flex items-start gap-3 p-4 border border-gray-200 rounded hover:border-blue-500 cursor-pointer transition">
+                        <input type="checkbox" class="iso-check mt-1 w-4 h-4 accent-blue-700">
+                        <span class="text-sm"><strong>Komitmen Manajemen:</strong> Kebijakan mutu dan struktur organisasi sudah terdokumentasi resmi.</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-4 border border-gray-200 rounded hover:border-blue-500 cursor-pointer transition">
+                        <input type="checkbox" class="iso-check mt-1 w-4 h-4 accent-blue-700">
+                        <span class="text-sm"><strong>SOP Operasional:</strong> Setiap divisi sudah memiliki Standard Operating Procedure (SOP) tertulis.</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-4 border border-gray-200 rounded hover:border-blue-500 cursor-pointer transition">
+                        <input type="checkbox" class="iso-check mt-1 w-4 h-4 accent-blue-700">
+                        <span class="text-sm"><strong>Pelatihan Karyawan:</strong> Tim inti sudah mendapatkan sosialisasi dasar standar ISO (Awareness).</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-4 border border-gray-200 rounded hover:border-blue-500 cursor-pointer transition">
+                        <input type="checkbox" class="iso-check mt-1 w-4 h-4 accent-blue-700">
+                        <span class="text-sm"><strong>Audit Internal:</strong> Pernah dilakukan evaluasi kinerja dan tinjauan manajemen secara berkala.</span>
+                    </label>
+                </div>
+
+                <div class="bg-blue-50 border border-blue-100 p-6 rounded-lg flex flex-col sm:flex-row justify-between items-center gap-4">
+                    <div>
+                        <p class="text-xs font-bold text-blue-700 uppercase">Skor Kesiapan Saat Ini</p>
+                        <p id="readiness-result" class="text-lg font-bold text-blue-950 mt-1">0% — Tahap Persiapan Awal (Disarankan Konsultasi GAP Assessment)</p>
+                    </div>
+                    <a href="contact_us.html" class="shrink-0 bg-blue-700 text-white text-sm font-bold px-6 py-3 rounded hover:bg-cyan-600 transition">
+                        Jadwalkan Konsultasi
+                    </a>
+                </div>
+            </section>
+
+            <!-- BAGIAN 2: GALERI KEGIATAN PELATIHAN & KONSULTASI -->
+            <section>
+                <div class="text-center mb-10">
+                    <p class="text-cyan-600 text-xs font-bold tracking-widest uppercase mb-2">ACTIVITY GALLERY</p>
+                    <h2 class="text-3xl font-bold text-blue-900">Dokumentasi Pelatihan & Workshop</h2>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div class="bg-white shadow-sm border border-gray-100 overflow-hidden group">
+                        <div class="overflow-hidden">
+                            <img src="images/hero.jpg" alt="In-House Training ISO" class="w-full h-52 object-cover group-hover:scale-105 transition duration-300">
+                        </div>
+                        <div class="p-5">
+                            <h3 class="font-bold text-blue-900 mb-1">In-House Management Training</h3>
+                            <p class="text-xs text-gray-500">Sesi diskusi interaktif bersama tim manajemen perusahaan klien.</p>
+                        </div>
+                    </div>
+
+                    <div class="bg-white shadow-sm border border-gray-100 overflow-hidden group">
+                        <div class="overflow-hidden">
+                            <img src="images/about.jpg" alt="Pendampingan Dokumen ISO" class="w-full h-52 object-cover group-hover:scale-105 transition duration-300">
+                        </div>
+                        <div class="p-5">
+                            <h3 class="font-bold text-blue-900 mb-1">GAP Assessment & Documentation</h3>
+                            <p class="text-xs text-gray-500">Penyusunan standar mutu berbasis ISO 9001:2015 & ISO 45001:2018.</p>
+                        </div>
+                    </div>
+
+                    <div class="bg-white shadow-sm border border-gray-100 overflow-hidden group">
+                        <div class="overflow-hidden">
+                            <img src="images/blog-2.jpg" alt="Workshop Internal Audit" class="w-full h-52 object-cover group-hover:scale-105 transition duration-300">
+                        </div>
+                        <div class="p-5">
+                            <h3 class="font-bold text-blue-900 mb-1">Internal Audit Workshop</h3>
+                            <p class="text-xs text-gray-500">Simulasi audit internal menjelang sertifikasi badan akreditasi resmi.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="bg-blue-950 text-blue-100 pt-14 pb-8 border-t border-blue-900">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-10 pb-10 border-b border-blue-900">
+            <div>
+                <h3 class="text-white text-lg font-bold mb-4">PT. Karya Inovasi Mutu</h3>
+                <p class="text-sm leading-7 text-blue-200">
+                    Penyedia jasa konsultansi dan pelatihan sistem manajemen terpercaya dengan metode yang berfokus pada mutu, efektif, dan efisien.
+                </p>
+            </div>
+            <div>
+                <h3 class="text-white text-lg font-bold mb-4">Navigasi Halaman</h3>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="index.html" class="hover:text-cyan-300 transition">Home</a></li>
+                    <li><a href="biodata.html" class="hover:text-cyan-300 transition">Biodata</a></li>
+                    <li><a href="contact_us.html" class="hover:text-cyan-300 transition">Contact Us</a></li>
+                    <li><a href="posts.html" class="hover:text-cyan-300 transition">Posts (API)</a></li>
+                    <li><a href="freepage.html" class="hover:text-cyan-300 transition">Free Page</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="text-white text-lg font-bold mb-4">Tautan Akademik</h3>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="https://fti.unai.edu/" target="_blank" rel="noopener noreferrer" class="text-cyan-300 hover:text-yellow-300 transition">Fakultas Teknologi Informasi (FTI UNAI) ↗</a></li>
+                    <li><a href="https://unai.edu/" target="_blank" rel="noopener noreferrer" class="text-cyan-300 hover:text-yellow-300 transition">Universitas Advent Indonesia (UNAI) ↗</a></li>
+                    <li><a href="https://kimmanajemen.co.id/" target="_blank" rel="noopener noreferrer" class="text-blue-200 hover:text-white transition">Referensi Asli: kimmanajemen.co.id ↗</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-6 pt-6 flex flex-col sm:flex-row justify-between items-center text-xs text-blue-300 gap-4">
+            <p>© 2026 PT. Karya Inovasi Mutu — Replikasi Final Project Web Development.</p>
+            <p>Built with HTML, JavaScript & Tailwind CSS.</p>
+        </div>
+    </footer>
+
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        menuBtn.addEventListener('click', () => {
+            const isHidden = mobileMenu.classList.toggle('hidden');
+            menuBtn.setAttribute('aria-expanded', String(!isHidden));
+        });
+
+        const checks = document.querySelectorAll('.iso-check');
+        const resultText = document.getElementById('readiness-result');
+
+        checks.forEach(box => {
+            box.addEventListener('change', () => {
+                const checkedCount = document.querySelectorAll('.iso-check:checked').length;
+                const percent = checkedCount * 25;
+                let status = 'Tahap Persiapan Awal (Disarankan Konsultasi GAP Assessment)';
+                if (percent === 50) status = 'Cukup Siap (Perlu Penguatan SOP & Awareness)';
+                if (percent === 75) status = 'Hampir Siap (Siap Masuk Tahap Internal Audit)';
+                if (percent === 100) status = 'Sangat Siap Menjalani Audit Sertifikasi ISO!';
+                resultText.textContent = `${percent}% — ${status}`;
+            });
+        });
+    </script>
+</body>
+</html>
